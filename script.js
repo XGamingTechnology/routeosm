@@ -1,4 +1,4 @@
-const apiKey = "5b3ce3597851110001cf62481961c0989052441bb89514e688dca347"; // ganti dengan API key dari https://openrouteservice.org
+const apiKey = ""; // ganti dengan API key dari https://openrouteservice.org
 
 const map = L.map("map").setView([-0.7893, 113.9213], 5);
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
