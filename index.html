@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGIS Routing - OpenRouteService</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  </head>
+  <body>
+    <h2>Routing OSM dengan OpenRouteService</h2>
+
+    <div id="controls">
+      <label for="profile">Pilih Jenis Rute:</label>
+      <select id="profile">
+        <option value="driving-car">Mobil</option>
+        <option value="cycling-regular">Sepeda</option>
+        <option value="foot-walking" selected>Pejalan Kaki</option>
+        <option value="wheelchair">Kursi Roda</option>
+      </select>
+      <button id="reset">Reset Titik</button>
+    </div>
+
+    <div id="map"></div>
+    <div id="info"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

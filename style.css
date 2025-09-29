@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+h2 {
+  padding: 10px;
+  background: #0077cc;
+  color: white;
+  margin: 0;
+}
+
+#controls {
+  padding: 10px;
+  background: #f0f0f0;
+}
+
+#map {
+  height: 70vh;
+}
+
+#info {
+  padding: 10px;
+  background: #fafafa;
+  border-top: 1px solid #ddd;
+}
